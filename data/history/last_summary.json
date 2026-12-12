@@ -1,0 +1,61 @@
+{
+  "as_of": "2026-12-11",
+  "regime": "normal",
+  "market_vol": 0.1377287086782539,
+  "stocks": [
+    {
+      "ticker": "AAPL",
+      "weight": 0.7744695008821604,
+      "vol": 0.2024906405118552,
+      "vol_pct": 0.3333333333333333,
+      "p_drop": 0.33044768736087066,
+      "drop_from_history": true,
+      "earnings_in": null
+    },
+    {
+      "ticker": "MSFT",
+      "weight": 0.45418035870291845,
+      "vol": 0.28228327979901685,
+      "vol_pct": 0.7496463932107497,
+      "p_drop": 0.27405392035617115,
+      "drop_from_history": true,
+      "earnings_in": null
+    },
+    {
+      "ticker": "NVDA",
+      "weight": 0.11907504963656099,
+      "vol": 0.6246090768620882,
+      "vol_pct": 0.8682225365393682,
+      "p_drop": 0.6382806223641758,
+      "drop_from_history": false,
+      "earnings_in": null
+    },
+    {
+      "ticker": "SPY",
+      "weight": 0.5424337194984119,
+      "vol": 0.1377287086782539,
+      "vol_pct": 0.5848656294200849,
+      "p_drop": 0.23899628710019416,
+      "drop_from_history": false,
+      "earnings_in": null
+    }
+  ],
+  "live_risk": [
+    {
+      "horizon": 5,
+      "scored": 92,
+      "vol_error": 0.4114513150787184,
+      "trailing_vol_error": 0.5536907009846513,
+      "brier": 0.23373804063515302,
+      "base_rate_brier": 0.27683166267136905
+    },
+    {
+      "horizon": 20,
+      "scored": 32,
+      "vol_error": 0.5607794882882072,
+      "trailing_vol_error": 0.48915710266728457,
+      "brier": 0.39814690534198727,
+      "base_rate_brier": 0.4170603488664718
+    }
+  ]
+}

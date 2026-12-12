@@ -1,0 +1,42 @@
+{
+  "buy_hold": {
+    "total_return": 4.612174059431373,
+    "cagr": 0.1350687423053134,
+    "volatility": 0.16947197687524482,
+    "sharpe": 0.8326998658675439,
+    "max_drawdown": -0.33717250635618634,
+    "calmar": 0.4005923963522336,
+    "avg_weight": 1.0,
+    "turnover_per_year": 0.0
+  },
+  "trailing_vol_target": {
+    "total_return": 3.3517459142226205,
+    "cagr": 0.11405990071393357,
+    "volatility": 0.12687027479596796,
+    "sharpe": 0.9151180587250958,
+    "max_drawdown": -0.1890751212816767,
+    "calmar": 0.6032517654398941,
+    "avg_weight": 0.8984663141118018,
+    "turnover_per_year": 1.1518226729271441
+  },
+  "model_vol_target": {
+    "total_return": 2.957817271387518,
+    "cagr": 0.1063229300302535,
+    "volatility": 0.13222681390423882,
+    "sharpe": 0.8306120617752812,
+    "max_drawdown": -0.25201085003949675,
+    "calmar": 0.4218982238804,
+    "avg_weight": 0.9193931680295476,
+    "turnover_per_year": 3.00138644892836
+  },
+  "model_vol_target_drop_filter": {
+    "total_return": 2.33547841592444,
+    "cagr": 0.09250870294865887,
+    "volatility": 0.11919235454463573,
+    "sharpe": 0.8021940273842674,
+    "max_drawdown": -0.24273025391185565,
+    "calmar": 0.38111731627097545,
+    "avg_weight": 0.8502254660190427,
+    "turnover_per_year": 6.176282159980176
+  }
+}
