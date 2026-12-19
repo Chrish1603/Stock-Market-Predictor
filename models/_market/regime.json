@@ -1,0 +1,9 @@
+{
+  "as_of": "2026-12-18",
+  "ticker": "SPY",
+  "regime": "normal",
+  "forecast_vol": 0.09246447426235611,
+  "vol_percentile": 0.24534965858252886,
+  "breadth": 0.532258064516129,
+  "trend_up": false
+}
